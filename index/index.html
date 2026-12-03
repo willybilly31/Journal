@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will's Journal</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" type="image/png" sizes="64x64" href="/Images/Flowers/favicon.png">
+    <style>
+        body {
+            --flower-branch: url('/Images/Leaves/1.png');
+            --flower-pink: url('/Images/Leaves/2.png');
+            --flower-striped: url('/Images/Leaves/3.png');
+            --flower-blush: url('/Images/Leaves/4.png');
+            --flower-rose: url('/Images/Leaves/5.png');
+
+            background-image:
+                var(--flower-blush), var(--flower-pink),
+                var(--flower-branch), var(--flower-striped),
+                var(--flower-rose), var(--flower-blush),
+                var(--flower-pink);
+            background-repeat: no-repeat;
+            background-size:
+                65px auto, 48px auto,
+                135px auto, 72px auto,
+                58px auto, 85px auto,
+                42px auto;
+            background-position:
+                left 3% top 22px, right 5% top 105px,
+                left -35px top 40%, right -12px top 48%,
+                left 3% top 78%, right 4% bottom 12px,
+                center bottom 4px;
+        }
+    </style>
+</head>
+<body>
+    <header class="Title">
+        <h1>Will's Journal</h1>
+    </header>
+
+    <main class="entry-grid">
+            <article class="entry">
+                <h2>November</h2>
+                <p>📌 Ottawa Ontario - November 2026</p>
+
+                <img
+        src="/Images/November/NRC.jpeg"
+        alt="Placeholder image"
+        class="entry-image"
+    >
+
+                <p><a href=/November/>Full Entry</a></p>
+            </article>
+            
+        <article class="entry">
+            <h2>Biodome</h2>
+            <p>📌 Montreal Quebec - October 20th 2026</p>
+
+            <img
+                src="/Images/Biodome Pics/BiodomePenguins.JPEG"
+                alt="Penguins at the Montreal Biodome"
+                class="entry-image"
+            >
+
+            <p><a href="/Biodome">Full Entry</a></p>
+        </article>
+
+        <article class="entry">
+            <h2>Saskatchewan</h2>
+            <p>📌 Regina/Craik Saskatchewan - July 2026</p>
+
+           <img
+    src="/Images/Saskatchewain Pics/Greenery.jpeg"
+    alt="Saskatchewan greenery"
+    class="entry-image"
+>
+
+            <p><a href="/SK/">Full Entry</a></p>
+        </article>
+
+        
+
+        <article class="entry">
+            <h2>Entry</h2>
+            <p>Lore ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+           <img
+    src="https://placehold.co/800x600?text=Placeholder"
+    alt="Placeholder image"
+    class="entry-image"
+>
+
+            <p><a href="/placeholder/">Full Entry</a></p>
+        </article>
+    </main>
+</body>
+</html>
